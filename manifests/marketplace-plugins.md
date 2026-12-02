@@ -1,11 +1,10 @@
 # Antigravity Marketplace Plugins Checklist
 
-Do **not** commit Marketplace plugin source code into this repo — install them directly from **Antigravity → Plugins Manager** on each machine so they receive automatic updates and keep auth tokens isolated.
+Install these **official Antigravity Marketplace plugins** directly from **Antigravity → Plugins Manager** on each machine so they receive automatic updates and keep auth tokens isolated.
 
-## Core Framework
-- [ ] **ag-kit** — Specialist agents, routing rules, and 40+ core engineering skills (`app-builder`, `architecture`, `clean-code`, `frontend-design`, `systematic-debugging`, etc.)
+*(Note: `ag-kit` is a community/custom plugin — NOT on the official Marketplace — so it is bundled directly in `plugins/ag-kit/` and installed automatically by `scripts/setup.ps1`.)*
 
-## Productivity & Cloud
+## Official Marketplace Plugins
 - [ ] **cloudflare** — Cloudflare Workers, Wrangler, Agents SDK, Turnstile
 - [ ] **firebase** — Firebase CLI & project tools
 - [ ] **gdrive** — Google Drive read/search/export
