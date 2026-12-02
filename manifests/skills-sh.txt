@@ -1,0 +1,4 @@
+# External skills installed via skills.sh (one package per line, lines starting with # are ignored)
+# Installed directly on each machine via `npx skills add <package>` so they always stay up to date.
+
+autoglm-browser-agent

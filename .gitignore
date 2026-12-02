@@ -1,0 +1,15 @@
+# Dependencies, caches & OS noise
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Never commit secrets, auth caches, or local Antigravity runtime folders
+.env
+.env.*
+*.key
+*.pem
+*token*.json
+*cookies*.json
+projects/
+sidecars/
